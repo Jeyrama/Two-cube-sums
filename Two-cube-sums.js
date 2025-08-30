@@ -10,3 +10,6 @@ Example:
   42   --> false  
   // cannot be expressed as the sum of two cubes in 2 different ways
 */
+
+
+// Solution
