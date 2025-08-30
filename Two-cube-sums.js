@@ -30,3 +30,15 @@ function hasTwoCubeSums(n) {
 }
 
 // or
+
+function hasTwoCubeSums(n) {
+  let cnt = 0;
+  let l = Math.cbrt(n / 2);
+  for(let i = 1; i < l; i++){
+    let cbr = Math.cbrt(n - i * i * i);
+    if (cbr == Math.floor(cbr))
+      cnt++;
+  }
+  return cnt >= 2;
+}
+
