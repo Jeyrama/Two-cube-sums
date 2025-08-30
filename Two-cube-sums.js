@@ -28,3 +28,5 @@ function hasTwoCubeSums(n) {
   }
   return false;
 }
+
+// or
